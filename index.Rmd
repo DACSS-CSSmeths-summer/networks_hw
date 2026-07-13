@@ -100,7 +100,7 @@ finalGraph
 
 Maybe better?
 
-```{r}
+```{r, warning=FALSE}
 
 ## here the final version
 finalGraph + labs(edge_width="Movies in commmon",
@@ -116,5 +116,5 @@ finalGraph + labs(edge_width="Movies in commmon",
 3.  Prepare a correlation plot with previous measures, and **comment** the result.
 4.  Redo the plot `finalGraph`, just showing the Hub nodes.
 5.  Answer: Is it possible communities are present? Support your answer with computations.
-6.  IF the presence of communities is possible, compute the communities using Girvan-Newman and Louvain algorithms. Plot only the best result.
+6.  IF the presence of communities is possible, compute the communities using `Girvan-Newman` (aka edge_betweenness), and `Louvain` algorithms, or other algorithms. Plot only the best result.
 
